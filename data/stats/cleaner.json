@@ -1,0 +1,17 @@
+{
+  "scrape_date": "2026-12-01",
+  "raw_records": 480,
+  "duplicates_removed": 0,
+  "missing_before": {
+    "installment_months": 1,
+    "installment_price_kzt": 1,
+    "bonus_percent": 18,
+    "rating": 480,
+    "ram_gb": 123
+  },
+  "rows_without_required_fields": 0,
+  "invalid_removed": 0,
+  "clean_records": 480,
+  "brands": 20,
+  "clean_path": "/opt/project/data/clean/kaspi_smartphones_2026-12-01.csv"
+}

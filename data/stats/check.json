@@ -1,0 +1,39 @@
+{
+  "scrape_date": "2026-12-01",
+  "loaded_rows": 480,
+  "rows_for_date": 481,
+  "total_rows": 961,
+  "duplicate_keys": 0,
+  "missing_required": 0,
+  "dates_in_table": [
+    "2026-11-29",
+    "2026-12-01"
+  ],
+  "top_brands": [
+    {
+      "brand": "Apple",
+      "products": 128,
+      "avg_price_kzt": 782720.0
+    },
+    {
+      "brand": "Samsung",
+      "products": 102,
+      "avg_price_kzt": 302335.0
+    },
+    {
+      "brand": "Redmi",
+      "products": 78,
+      "avg_price_kzt": 165487.0
+    },
+    {
+      "brand": "Poco",
+      "products": 34,
+      "avg_price_kzt": 200720.0
+    },
+    {
+      "brand": "Honor",
+      "products": 31,
+      "avg_price_kzt": 195500.0
+    }
+  ]
+}

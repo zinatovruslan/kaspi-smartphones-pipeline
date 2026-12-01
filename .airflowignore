@@ -1,0 +1,7 @@
+src/
+data/
+sql/
+logs/
+report/
+venv/
+.venv/

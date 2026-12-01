@@ -1,0 +1,8 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+airflow_home/
+logs/
+data/error_page_*.png
+.DS_Store

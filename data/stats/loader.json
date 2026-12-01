@@ -1,0 +1,9 @@
+{
+  "scrape_date": "2026-12-01",
+  "rows_in_file": 480,
+  "inserted": 0,
+  "updated": 480,
+  "rows_for_date": 481,
+  "total_rows": 961,
+  "db_path": "/opt/project/data/output.db"
+}
